@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="../CalcEngineV2.0/CalcEngineV2.csproj" />
+  <Project Path="ClassCalc.csproj" />
+</Solution>

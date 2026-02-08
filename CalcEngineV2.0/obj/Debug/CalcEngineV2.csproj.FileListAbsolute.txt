@@ -1,0 +1,6 @@
+C:\Users\tsutr\source\repos\CalcEngineV2.0\obj\Debug\CalcEngineV2.csproj.AssemblyReference.cache
+C:\Users\tsutr\source\repos\CalcEngineV2.0\obj\Debug\CalcEngineV2.csproj.CoreCompileInputs.cache
+C:\Users\tsutr\source\repos\CalcEngineV2.0\bin\Debug\CalcEngineV2.0.dll
+C:\Users\tsutr\source\repos\CalcEngineV2.0\bin\Debug\CalcEngineV2.0.pdb
+C:\Users\tsutr\source\repos\CalcEngineV2.0\obj\Debug\CalcEngineV2.0.dll
+C:\Users\tsutr\source\repos\CalcEngineV2.0\obj\Debug\CalcEngineV2.0.pdb

@@ -1,0 +1,175 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\tsutr\\source\\repos\\ClassCalc\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{28E2BB08-76D8-4483-97C6-7DD5BAF562A7}|ClassCalc.csproj|c:\\users\\tsutr\\source\\repos\\classcalc\\classcalc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{28E2BB08-76D8-4483-97C6-7DD5BAF562A7}|ClassCalc.csproj|solutionrelative:classcalc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28E2BB08-76D8-4483-97C6-7DD5BAF562A7}|ClassCalc.csproj|c:\\users\\tsutr\\source\\repos\\classcalc\\classcalc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{28E2BB08-76D8-4483-97C6-7DD5BAF562A7}|ClassCalc.csproj|solutionrelative:classcalc.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28E2BB08-76D8-4483-97C6-7DD5BAF562A7}|ClassCalc.csproj|c:\\users\\tsutr\\source\\repos\\classcalc\\classcalc.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{28E2BB08-76D8-4483-97C6-7DD5BAF562A7}|ClassCalc.csproj|solutionrelative:classcalc.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF274B12-8B9A-4DC8-B9D5-B3EEED9E40BD}|..\\CalcEngineV2.0\\CalcEngineV2.csproj|c:\\users\\tsutr\\source\\repos\\calcenginev2.0\\clear.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{28E2BB08-76D8-4483-97C6-7DD5BAF562A7}|ClassCalc.csproj|c:\\users\\tsutr\\source\\repos\\classcalc\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{28E2BB08-76D8-4483-97C6-7DD5BAF562A7}|ClassCalc.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF274B12-8B9A-4DC8-B9D5-B3EEED9E40BD}|..\\CalcEngineV2.0\\CalcEngineV2.csproj|c:\\users\\tsutr\\source\\repos\\calcenginev2.0\\add.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF274B12-8B9A-4DC8-B9D5-B3EEED9E40BD}|..\\CalcEngineV2.0\\CalcEngineV2.csproj|c:\\users\\tsutr\\source\\repos\\calcenginev2.0\\diff.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF274B12-8B9A-4DC8-B9D5-B3EEED9E40BD}|..\\CalcEngineV2.0\\CalcEngineV2.csproj|c:\\users\\tsutr\\source\\repos\\calcenginev2.0\\mult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EF274B12-8B9A-4DC8-B9D5-B3EEED9E40BD}|..\\CalcEngineV2.0\\CalcEngineV2.csproj|c:\\users\\tsutr\\source\\repos\\calcenginev2.0\\div.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "DIv.cs",
+              "DocumentMoniker": "C:\\Users\\tsutr\\source\\repos\\CalcEngineV2.0\\DIv.cs",
+              "RelativeDocumentMoniker": "..\\CalcEngineV2.0\\DIv.cs",
+              "ToolTip": "C:\\Users\\tsutr\\source\\repos\\CalcEngineV2.0\\DIv.cs",
+              "RelativeToolTip": "..\\CalcEngineV2.0\\DIv.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T07:35:30.713Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ClassCalc.cs",
+              "DocumentMoniker": "C:\\Users\\tsutr\\source\\repos\\ClassCalc\\ClassCalc.cs",
+              "RelativeDocumentMoniker": "ClassCalc.cs",
+              "ToolTip": "C:\\Users\\tsutr\\source\\repos\\ClassCalc\\ClassCalc.cs*",
+              "RelativeToolTip": "ClassCalc.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T09:08:19.504Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Clear.cs",
+              "DocumentMoniker": "C:\\Users\\tsutr\\source\\repos\\CalcEngineV2.0\\Clear.cs",
+              "RelativeDocumentMoniker": "..\\CalcEngineV2.0\\Clear.cs",
+              "ToolTip": "C:\\Users\\tsutr\\source\\repos\\CalcEngineV2.0\\Clear.cs",
+              "RelativeToolTip": "..\\CalcEngineV2.0\\Clear.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T07:34:45.871Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ClassCalc.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\tsutr\\source\\repos\\ClassCalc\\ClassCalc.cs",
+              "RelativeDocumentMoniker": "ClassCalc.cs",
+              "ToolTip": "C:\\Users\\tsutr\\source\\repos\\ClassCalc\\ClassCalc.cs [Design]*",
+              "RelativeToolTip": "ClassCalc.cs [Design]*",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T05:59:09.673Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ClassCalc.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\tsutr\\source\\repos\\ClassCalc\\ClassCalc.Designer.cs",
+              "RelativeDocumentMoniker": "ClassCalc.Designer.cs",
+              "ToolTip": "C:\\Users\\tsutr\\source\\repos\\ClassCalc\\ClassCalc.Designer.cs",
+              "RelativeToolTip": "ClassCalc.Designer.cs",
+              "ViewState": "AgIAAEwAAAAAAAAAAAAgwK8AAABDAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T06:01:53.783Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Mult.cs",
+              "DocumentMoniker": "C:\\Users\\tsutr\\source\\repos\\CalcEngineV2.0\\Mult.cs",
+              "RelativeDocumentMoniker": "..\\CalcEngineV2.0\\Mult.cs",
+              "ToolTip": "C:\\Users\\tsutr\\source\\repos\\CalcEngineV2.0\\Mult.cs",
+              "RelativeToolTip": "..\\CalcEngineV2.0\\Mult.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwBAAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T07:35:09.802Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Diff.cs",
+              "DocumentMoniker": "C:\\Users\\tsutr\\source\\repos\\CalcEngineV2.0\\Diff.cs",
+              "RelativeDocumentMoniker": "..\\CalcEngineV2.0\\Diff.cs",
+              "ToolTip": "C:\\Users\\tsutr\\source\\repos\\CalcEngineV2.0\\Diff.cs",
+              "RelativeToolTip": "..\\CalcEngineV2.0\\Diff.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T07:35:57.85Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Add.cs",
+              "DocumentMoniker": "C:\\Users\\tsutr\\source\\repos\\CalcEngineV2.0\\Add.cs",
+              "RelativeDocumentMoniker": "..\\CalcEngineV2.0\\Add.cs",
+              "ToolTip": "C:\\Users\\tsutr\\source\\repos\\CalcEngineV2.0\\Add.cs",
+              "RelativeToolTip": "..\\CalcEngineV2.0\\Add.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T11:19:18.592Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\tsutr\\source\\repos\\ClassCalc\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\tsutr\\source\\repos\\ClassCalc\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAqwAgAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-02-07T06:02:07.458Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

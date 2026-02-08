@@ -1,0 +1,13 @@
+C:\Users\tsutr\source\repos\ClassCalc\obj\Debug\ClassCalc.csproj.AssemblyReference.cache
+C:\Users\tsutr\source\repos\ClassCalc\obj\Debug\ClassCalc.ClassCalc.resources
+C:\Users\tsutr\source\repos\ClassCalc\obj\Debug\ClassCalc.Properties.Resources.resources
+C:\Users\tsutr\source\repos\ClassCalc\obj\Debug\ClassCalc.csproj.GenerateResource.cache
+C:\Users\tsutr\source\repos\ClassCalc\obj\Debug\ClassCalc.csproj.CoreCompileInputs.cache
+C:\Users\tsutr\source\repos\ClassCalc\bin\Debug\ClassCalc.exe.config
+C:\Users\tsutr\source\repos\ClassCalc\bin\Debug\ClassCalc.exe
+C:\Users\tsutr\source\repos\ClassCalc\bin\Debug\ClassCalc.pdb
+C:\Users\tsutr\source\repos\ClassCalc\bin\Debug\CalcEngineV2.0.dll
+C:\Users\tsutr\source\repos\ClassCalc\bin\Debug\CalcEngineV2.0.pdb
+C:\Users\tsutr\source\repos\ClassCalc\obj\Debug\ClassCalc.csproj.Up2Date
+C:\Users\tsutr\source\repos\ClassCalc\obj\Debug\ClassCalc.exe
+C:\Users\tsutr\source\repos\ClassCalc\obj\Debug\ClassCalc.pdb
